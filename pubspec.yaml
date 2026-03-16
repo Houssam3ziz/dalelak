@@ -1,0 +1,46 @@
+name: dalelak
+description: "A new Flutter project."
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  bloc: ^8.1.4
+  flutter_bloc: ^8.1.4
+  firebase_core: 2.23.0
+  firebase_auth: ^4.14.1
+  google_sign_in: 6.1.5
+  google_sign_in_ios: 5.7.6
+  shared_preferences: ^2.3.3
+  intl: any
+  go_router: ^14.6.2
+  svg_flutter: ^0.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+
+  assets:
+    - assets/images/splash/
+    - assets/images/
+    - assets/fonts/Alexandria/
+
+  fonts:
+    - family: Alexandria
+      fonts:
+        - asset: assets/fonts/Alexandria/Alexandria-VariableFont_wght.ttf

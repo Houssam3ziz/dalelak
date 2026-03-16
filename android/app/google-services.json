@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "493144563691",
+    "project_id": "dalelak-ea135",
+    "storage_bucket": "dalelak-ea135.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493144563691:android:ba3ec5ab72331783bd43ae",
+        "android_client_info": {
+          "package_name": "com.example.dalelak"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "493144563691-e5ta782hn7imt9r919mmf5f1c9vpd5iu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCVLJgf33YBCruTWHhydj-U-vYvoXfDh0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "493144563691-e5ta782hn7imt9r919mmf5f1c9vpd5iu.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "493144563691-bbn9dnm6jjtcbkk4bufpomcsvjeeklvt.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dalelak"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
